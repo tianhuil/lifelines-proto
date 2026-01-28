@@ -2,14 +2,14 @@
 
 
 def greet(name: str) -> str:
-    """
-    Generate a greeting message for the given name.
+    """Generate a greeting message for the given name.
 
     Args:
         name: The name to greet.
 
     Returns:
         A greeting message.
+
     """
     return f"Hello, {name}!"
 
